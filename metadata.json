@@ -1,0 +1,5 @@
+{
+  "name": "KYC Simulator",
+  "description": "A comprehensive KYC (Know Your Customer) compliance simulator web application for training and skill development. Users verify synthetic identities in a realistic workspace.",
+  "requestFramePermissions": []
+}
